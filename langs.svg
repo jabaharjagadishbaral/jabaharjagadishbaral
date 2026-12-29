@@ -7,12 +7,12 @@
       <text x="20" y="58">PHP</text>
       <rect x="90" y="48" width="360" height="12" rx="6" fill="#ffffff10"/>
       <rect x="90" y="48" height="12" rx="6" fill="#7c3aed" width="0"><animate attributeName="width" from="0" to="205" dur="1s" begin="0.3s" fill="freeze"/></rect>
-      <text x="460" y="58" text-anchor="end">56.9%</text>
+      <text x="460" y="58" text-anchor="end">56.8%</text>
 
       <text x="20" y="88">Python</text>
       <rect x="90" y="78" width="360" height="12" rx="6" fill="#ffffff10"/>
-      <rect x="90" y="78" height="12" rx="6" fill="#3776ab" width="0"><animate attributeName="width" from="0" to="45" dur="1s" begin="0.5s" fill="freeze"/></rect>
-      <text x="460" y="88" text-anchor="end">12.5%</text>
+      <rect x="90" y="78" height="12" rx="6" fill="#3776ab" width="0"><animate attributeName="width" from="0" to="46" dur="1s" begin="0.5s" fill="freeze"/></rect>
+      <text x="460" y="88" text-anchor="end">12.6%</text>
 
       <text x="20" y="118">JavaScript</text>
       <rect x="90" y="108" width="360" height="12" rx="6" fill="#ffffff10"/>
